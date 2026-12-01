@@ -1,16 +1,16 @@
- CE101 � LeetCode 121: Best Time to Buy and Sell Stock
+ CE101  LeetCode 121: Best Time to Buy and Sell Stock
 
-Student: �rem durmaz 
+Student: İrem durmaz 
 Student ID: 240170047
 
 
 ## Files
 
-- `original.c` — starter implementation from the assignment, with the two original tests.
-- `optimized_time.c` — one-pass implementation with the original and two additional test cases.
-- `optimized_space.c` — the same one-pass implementation, which uses constant auxiliary space.
-- `report.pdf` 
-- `screenshots/
+- `original.c starter implementation from the assignment, with the two original tests.
+- `optimized_time.c one-pass implementation with the original and two additional test cases.
+- `optimized_space.c the same one-pass implementation, which uses constant auxiliary space.
+- `report.pdf 
+- `screenshots
 ## Compile and run
 
 With GCC in C99 mode:
@@ -48,7 +48,7 @@ These are expected outputs. Replace them with your own verified results if they 
 
 | Version | Time | Auxiliary space |
 |---|---:|---:|
-| Starter | O(n²) | O(n) |
+| Starter | O(nÂ²) | O(n) |
 | One-pass improvement | O(n) | O(1) |
 
 
